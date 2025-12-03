@@ -1,0 +1,187 @@
+/* --- Global Styles for Classic Look --- */
+body {
+    font-family: 'Georgia', serif; /* Classic, readable serif font */
+    color: #333; /* Dark gray text for contrast */
+    background-color: #fff; /* Clean white background */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Garamond', serif; /* Another classic serif for headings */
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #111; /* Almost black for strong headings */
+}
+
+/* --- Header & Navigation --- */
+.header {
+    background-color: #f7f7f7; /* Very light gray background */
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd; /* Subtle bottom border */
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+    letter-spacing: 3px;
+}
+
+.header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.header nav ul li {
+    margin: 0 15px;
+}
+
+.header nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 10px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.header nav ul li a:hover {
+    color: #000;
+    border-bottom: 2px solid #555; /* Classic hover effect */
+}
+
+/* Call-to-Action Button (CTA) Styling */
+.cta-button {
+    background-color: #333; /* Dark button background */
+    color: #fff !important; /* White text on button */
+    padding: 8px 15px;
+    border: 1px solid #333;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #000;
+    border-bottom: 2px solid #000 !important; /* Override standard hover */
+}
+
+/* --- Main Content Sections --- */
+section {
+    padding: 40px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee; /* Light separator */
+}
+
+.hero-section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.hero-section p {
+    font-style: italic;
+    color: #666;
+}
+
+/* --- Portfolio Grid (index.html) --- */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.category-item {
+    text-align: center;
+    border: 1px solid #eee; /* Very light border */
+    padding: 15px;
+    transition: box-shadow 0.3s;
+     justify-content: center;
+}
+
+.category-item:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Subtle lift on hover */
+}
+
+.category-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    object-fit: cover;
+    aspect-ratio: 4/3; /* Consistent aspect ratio for images */
+}
+
+.category-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.3em;
+}
+
+.category-item p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* --- About Section --- */
+.about-section {
+    text-align: center;
+}
+
+/* --- Booking Form (booking.html) --- */
+.booking-form-section {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #fafafa;
+    border: 1px solid #eee;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="email"],
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Includes padding in width */
+    font-family: inherit;
+}
+
+.booking-form button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8em;
+    border-top: 1px solid #111;
+}

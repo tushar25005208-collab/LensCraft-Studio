@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session - LensCraft Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>LensCraft Studio</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Portfolio</a></li>
+                
+                <li><a href="booking.html" class="cta-button">Book a Session</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="booking-form-section">
+            <h2>Book Your Photography Session</h2>
+            <p>Please fill out the form below to inquire about my availability and pricing. I will get back to you within 24-48 hours.</p>
+
+            <form class="booking-form">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="session-type">Type of Session:</label>
+                <select id="session-type" name="session-type" required>
+                    <option value="">-- Select a Category --</option>
+                    <option value="portrait">Portrait</option>
+                    <option value="wedding">Wedding/Engagement</option>
+                    <option value="commercial">Commercial/Events</option>
+                    <option value="other">Other</option>
+                    <option value="blackwhite">Black & White</option>
+        <option value="landscape">Landscape</option>
+                </select>
+
+                <label for="details">Session Details/Date Preference:</label>
+                <textarea id="details" name="details" rows="5" required></textarea>
+
+                <button type="submit" class="cta-button">Send Inquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; LensCraft Studio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
